@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+env/
+*.egg
+
+# 数据集（大文件，不进 git）
+B_datasets/
+Java_datasets/
+*.csv
+*.jsonl
+*.parquet
+
+# 权重文件
+*.ckpt*
+*.pth
+*.pt
+*.h5
+*.safetensors
+weights.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
